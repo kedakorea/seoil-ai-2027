@@ -439,7 +439,7 @@ footer .host b{color:#fff;font-weight:700}
  const shown=new Set(),ondes=[...ab.querySelectorAll('.orb .nd')],olns=[...ab.querySelectorAll('.orb .ln')],orot=document.getElementById('orot');
  const frame=()=>{
   let r=sec.getBoundingClientRect(),tot=sec.offsetHeight-innerHeight,t=clamp(-r.top/tot);
-  const sc=.7+ease(clamp(t/.8))*3.4;dr.style.transform=`translateY(${(1-clamp(t*2))*30}px) scale(${sc})`;
+  const sc=.7+ease(clamp(t/.8))*3.4;dr.style.transform=`scale(${sc}) translateY(-5.5%)`; // 12/28 대표님: 문 몸통(그림 안에서 5.5% 아래)을 고리 정중앙에 — 처음 30px 내려 있던 것도 뺌
   ring.style.transform=`rotate(${t*90}deg) scale(${.9+t*1.6})`;ring.style.opacity=.3*(1-clamp((t-.5)/.3));
   C.forEach(c=>{const k=ease(clamp(t/.7));c.el.style.transform=`translate(-50%,-50%) translate(${Math.cos(c.ang)*c.dist*k}px,${Math.sin(c.ang)*c.dist*k-60*k}px) rotate(${c.rot*k}deg) scale(${c.s})`;c.el.style.opacity=clamp(t*4)*(1-clamp((t-.75)/.2))});
   const o1=clamp((t-.06)/.08)*(1-clamp((t-.32)/.06)),o2=clamp((t-.4)/.06)*(1-clamp((t-.7)/.06));
