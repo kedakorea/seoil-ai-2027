@@ -279,8 +279,8 @@ header .btn{padding:6px 6px 6px 18px;font-size:14px}header .btn i{width:28px;hei
 #apply .ap h3{margin-top:12px;font:900 clamp(26px,3.4vw,40px)/1.2 Pretendard;letter-spacing:-.03em}
 #apply .ap h3 em{font-style:normal;color:#2C55F0}
 #apply .ap p{margin-top:8px;font-size:15px;color:#4A5070}
-#apply .ap a.go{width:74px;height:74px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 30px/1 SG;flex:none;transition:transform .25s}
-#apply .ap a.go:hover{transform:scale(1.08) translateX(3px)}
+#apply a.ap{text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s}#apply a.ap:hover{transform:translateY(-3px);box-shadow:0 0 80px rgba(110,160,255,.45)}#apply .ap .go{width:74px;height:74px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 30px/1 SG;flex:none;transition:transform .25s}
+#apply a.ap:hover .go{transform:scale(1.08) translateX(3px)}
 @media(max-width:760px){#apply .ap{flex-direction:column;text-align:center}#apply .ap img{display:none}}
 footer{padding:60px 0 100px;text-align:center;color:var(--mute);font-size:14px}
 footer img{height:40px;opacity:.9}
@@ -377,7 +377,7 @@ footer .host b{color:#fff;font-weight:700}
   <div class="row rv"><span class="tm">14:00</span><div class="sb"><img class="av" src="a/p_jang.jpg" alt="장윤석 박사" loading="lazy"><div><div class="ti">제조 현장에서는 AI에 어디까지 맡길까?</div><div class="who">General &amp; Company <b>장윤석 박사</b></div></div></div><span class="tg"><span class="tag">KEYNOTE 03</span></span></div>
   <div class="row rv"><span class="tm">15:00</span><div class="sb"><img class="av" src="a/p_alf.jpg" alt="Alf Bae 박사" loading="lazy"><div><div class="ti">핀란드 디자인과 AI의 최신 동향</div><div class="who">핀란드 <b>Alf Bae 박사</b></div></div></div><span class="tg"><span class="tag">KEYNOTE 04</span></span></div>
   <div class="row s rv"><span class="tm">15:50</span><div class="ti">휴식 · 네트워킹</div></div>
-  <div class="row rv"><span class="tm">16:20</span><div class="sb"><img class="av emb" src="a/emb.png" alt="서일대학교" loading="lazy"><div><div class="ti">서일대 산학협력 사례와 인재 양성 계획</div><div class="who"><b>서일대학교</b></div></div></div><span class="tg"><span class="tag v">특별발표</span></span></div>
+  <div class="row rv"><span class="tm">16:20</span><div class="sb"><img class="av" src="a/p_kim.jpg" alt="김민철 교수" loading="lazy"><div><div class="ti">서일에서 준비하는 미래, AI와 함께 성장하는 인재</div><div class="who">서일대학교 <b>김민철 교수</b></div></div></div><span class="tg"><span class="tag v">특별발표</span></span></div>
   <div class="row s rv"><span class="tm">16:50</span><div class="ti">폐회</div></div>
  </div>
 </div></section>
@@ -414,12 +414,12 @@ footer .host b{color:#fff;font-weight:700}
 
 <section id="apply" class="sec" style="padding-top:30px"><div class="wrap">
  <div class="idx rv"><b>05</b><span class="en">REGISTRATION</span></div>
- <div class="ap rv">
+ <a class="ap rv" href="https://forms.gle/4qCBC7kbAJ8E92YR6" target="_blank" rel="noopener" aria-label="참가 신청하기">
   <img src="a/qr.svg" alt="참가 신청 QR">
   <div class="tx"><span class="tg">무료 참가신청</span><h3><em>지금</em> 바로 신청하세요</h3><p><b style="color:#0b1230">무료 행사</b> · 사전 신청제(현장 등록 가능) · 짧은 주소 <b style="color:#3b5bff">is.gd/seoilai2027</b> · 온오프믹스에서 '서일대학교' 검색해도 신청할 수 있어요 · 차량번호를 적어 주시면 무료 주차</p></div>
   <div class="ct"><span class="cp">문의 · AI사무국</span><div class="em">calcutta@calcutta.co.kr</div><div class="ph">070-7539-9663</div></div>
-  <a class="go" href="https://forms.gle/4qCBC7kbAJ8E92YR6" target="_blank" rel="noopener" aria-label="참가 신청하기">→</a>
- </div>
+  <span class="go" aria-hidden="true">→</span>
+ </a>
 </div></section>
 
 <footer><div class="wrap">
